@@ -18,7 +18,7 @@ Use fictional placeholder details only. No real patient data, clinician credenti
 
 ## SEO and accessibility
 
-Every page needs a unique title, description, one H1, logical headings, descriptive alt text and relevant internal links. Keep sitewide noindex/nofollow and robots disallow. Do not add real-business LocalBusiness schema. Set NEXT_PUBLIC_SITE_URL only to a verified origin. Preserve labelled fields, field-specific errors, keyboard navigation, visible focus, accessible dialogs and reduced motion.
+Every page needs a unique title, description, one H1, logical headings, descriptive alt text and relevant internal links. Keep the sitewide `noindex, follow` (page metadata and the `X-Robots-Tag` header in vercel.json). Keep robots.txt at `Allow: /` so search engines can read the noindex, and publish no sitemap. Do not add real-business LocalBusiness schema. Set NEXT_PUBLIC_SITE_URL only to a verified origin. Preserve labelled fields, field-specific errors, keyboard navigation, visible focus, accessible dialogs and reduced motion.
 
 ## Workflow and deployment
 

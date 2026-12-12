@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   description:
     "A fictional Brampton dental studio website by MSPixelPulse. Explore family and cosmetic care concepts and a safe demonstration appointment experience.",
-  robots: { index: false, follow: false },
+  robots: { index: false, follow: true },
   openGraph: {
     title: "LUMINA Dental Studio — A Brighter Smile Begins Here",
     description:
