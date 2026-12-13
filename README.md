@@ -116,11 +116,11 @@ After an eligible hosting decision:
 
 1. Reuse this existing Vercel project; verify account, plan, repository and exact `main` SHA. Do not create another project or transfer the repo to evade limits.
 2. Keep Framework **Next.js**, Output Directory **automatic/default** (no override), and Root Directory **./**.
-3. Set `NEXT_PUBLIC_SITE_URL` to the actual verified production origin before building. It is public configuration, not a secret. Until then metadata resolves to `http://localhost:3000` and the sitemap is intentionally empty.
+3. Set `NEXT_PUBLIC_SITE_URL` to the actual verified production origin before building. It is public configuration, not a secret. Until then metadata resolves to `http://localhost:3000`.
 4. Remove the automatic-deployment pause only after publication is permitted, then stage/redeploy the exact checked commit through the existing project.
 5. Verify the canonical live origin, all 24 pages, 404, forms, assets and deployment SHA. Only then update this README, portfolio listing and Aurelion registration.
 
-Search indexing remains disabled through page `noindex, nofollow`, `robots.txt`, and hosting headers. No real-business LocalBusiness schema, fake reviews or patient-result markup is used.
+Search indexing remains disabled through page `noindex, follow` metadata and the `X-Robots-Tag` hosting header. `robots.txt` allows crawling so search engines can read the noindex, and no sitemap is published. No real-business LocalBusiness schema, fake reviews or patient-result markup is used.
 
 ## Design, assets and integration handoff
 
@@ -129,8 +129,8 @@ See [design notes](docs/DESIGN.md), [asset licences](docs/ASSET-LICENSES.md), [Q
 ## Website and demo management
 
 - **Live Website:** [https://dental.mspixelpulse.com](https://dental.mspixelpulse.com)
-- **Original Vercel URL (fallback):** [https://demo-lumina-dental.vercel.app](https://demo-lumina-dental.vercel.app)
+- **Original Vercel URL:** `https://demo-lumina-dental.vercel.app` (redirects to the live website)
 - **MSPixelPulse Projects:** [MSPixelPulse Projects](https://mspixelpulse.com/projects)
 - **Aurelion Demo Library:** [Private Demo Management — Owner Access Required](https://mahakpatel.com/play/ai?view=demo-library)
 
-The category subdomain is the primary public demo link; the original Vercel address stays available as a fallback. The Aurelion link is an owner-only management interface and does not grant access.
+The category subdomain is the primary public demo link; the original Vercel address redirects to it (`vercel.json`). The Aurelion link is an owner-only management interface and does not grant access.

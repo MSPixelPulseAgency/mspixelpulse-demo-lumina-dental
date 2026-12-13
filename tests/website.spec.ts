@@ -94,9 +94,10 @@ test("internal links resolve, assets load, and unknown route gives 404", async (
   }
   expect((await request.get("/unavailable-page/")).status()).toBe(404);
   expect((await request.get("/robots.txt")).status()).toBe(200);
-  expect(await (await request.get("/robots.txt")).text()).toContain(
-    "Disallow: /",
-  );
+  const robotsTxt = await (await request.get("/robots.txt")).text();
+  expect(robotsTxt).toContain("Allow: /");
+  expect(robotsTxt).not.toContain("Disallow: /");
+  expect((await request.get("/sitemap.xml")).status()).toBe(404);
 });
 test("mobile navigation, focus loop, Escape and destination", async ({
   page,

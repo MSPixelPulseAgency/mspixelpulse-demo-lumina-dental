@@ -13,7 +13,7 @@ Verified locally on 9 October 2026 against the production static export unless n
 | Dependencies          | `npm audit` reported zero vulnerabilities after toolchain updates                                                                                                     |
 | Responsive layout     | 24 content pages × 8 widths: 320, 375, 390, 430, 768, 1024, 1440, 1920; no horizontal overflow; one H1, titles/descriptions, demo disclaimers and every image checked |
 | Accessibility         | axe WCAG 2/2.1/2.2 AA scans on all 24 pages at 390 and 1440 px; zero detected violations                                                                              |
-| Navigation            | Internal route links return 200; unknown route returns 404; robots disallows indexing                                                                                 |
+| Navigation            | Internal route links return 200; unknown route returns 404; robots.txt allows crawling; pages are noindex                                                             |
 | Keyboard interactions | Mobile menu focus loop, Escape and destination; gallery dialog Escape/focus restoration; FAQ Enter toggle                                                             |
 | Appointment safety    | Required-field validation and focus, safe sample fill, simulated result, cleared values; no POST, data-bearing URL, cookies, localStorage or sessionStorage           |
 | No JavaScript         | Reading remains available; form controls and submission remain disabled with an explanatory message                                                                   |

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
-  return { rules: { userAgent: "*", disallow: "/" } };
+  // Crawling stays open so search engines can read the sitewide noindex.
+  return { rules: { userAgent: "*", allow: "/" } };
 }
 export const dynamic = "force-static";
