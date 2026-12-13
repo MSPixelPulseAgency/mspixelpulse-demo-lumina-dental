@@ -3177,3 +3177,30 @@ picture {
 .hero-copy {
   animation: note-enter 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+
+/* Phase 3 QA: keep the stock-image caption clear of the overlapping quote
+   card (they collided at 768-1099px), lift the tiniest mobile type to 8px,
+   and give the demo-bar and footer legal links a 24px tap height. */
+.intro-photo .photo-caption {
+  right: 181px;
+}
+.demo-bar a,
+.footer-bottom > div a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+@media (max-width: 1099px) {
+  .intro-photo .photo-caption {
+    right: 167px;
+  }
+}
+@media (max-width: 767px) {
+  .intro-photo .photo-caption {
+    right: 157px;
+    font-size: 8px;
+  }
+  .intro-quote small {
+    font-size: 8px;
+  }
+}
