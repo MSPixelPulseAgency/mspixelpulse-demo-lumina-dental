@@ -33,7 +33,7 @@ The existing project's initial deployment `dpl_9dQkd2VNUV9bffWcNuuqBh59jnra` fai
 - Build Output API version 3, with zero function directories. All 24 content HTML pages and 404 are packaged unchanged, and all 34 public assets match source bytes.
 - TypeScript, lint, formatting and diff checks passed. Ignore `.vercel/` in lint and formatting so generated bundles and downloaded environment files are excluded.
 - Repair browser regression suite: **18 passed (3.1 minutes)**, including 192 page/viewport checks, 48 accessibility scans, route/asset loading, navigation and safe appointment interactions.
-- The production address returned HTTP 404 / `DEPLOYMENT_NOT_FOUND`. No successful production deployment or live-site verification is claimed. Automatic Git deployments are deliberately paused while the Hobby commercial-use restriction remains.
+- At the time of this repair the site was not yet published. It is now live at https://dental.mspixelpulse.com, deployed from `main` on Vercel.
 - Website source, assets, Next config, package versions and lockfile are unchanged. The local dev server was restarted on port 3000 after the clean build. When the provider project was externally replaced, the output setting and local link were refreshed to current project `prj_degeuzj9Mh34YuMZxqkNWHmITgqN` and its local production packaging was rechecked.
 
 ## Visual review
@@ -54,4 +54,4 @@ The production site is static, with locally bundled open fonts, responsive WebP 
 
 Browser viewport emulation does not establish physical-device behavior. Automated axe checks do not establish full WCAG certification. Field performance and live-provider route behavior cannot be verified before actual publication.
 
-Production deployment is blocked by the verified Vercel Hobby commercial-use restriction, as required by the brief. There is no verified live website, successful production deployment SHA, live website QA, published portfolio card or Published Aurelion registration. See [the integration handoff](INTEGRATIONS.md).
+The site is now live at https://dental.mspixelpulse.com, deployed from `main` on Vercel. The checks recorded above were run locally before publication, not against the live site. See [the integration handoff](INTEGRATIONS.md).
