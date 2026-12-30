@@ -4,7 +4,7 @@ The website is live at https://dental.mspixelpulse.com. The Projects page and De
 
 ## Hosting
 
-Vercel deploys the site from `main`. The framework preset is Next.js with no Output Directory override, and the static export stays enabled. The original address, `demo-lumina-dental.vercel.app`, redirects to the live site through `vercel.json`.
+Vercel deploys the site from `main`. The framework preset is Next.js with no Output Directory override, and the static export stays enabled.
 
 ## MSPixelPulse Projects page
 
